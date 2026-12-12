@@ -36,7 +36,7 @@ Before eye opening, structured waves of spontaneous activity propagate across th
 
 ---
 
-## Quick Start (First Clone)
+## Quick Start 
 
 ### 1. Clone and enter the repository
 
