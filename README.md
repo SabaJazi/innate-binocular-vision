@@ -114,11 +114,11 @@ If the task does not appear, make sure the repository folder is opened as a VS C
 
 Pipeline overview:
 
-![LGN pipeline overview](lgn_pipeline_overview.png)
+![LGN pipeline overview](assets/lgn1.png)
 
 Internal detail:
 
-![LGN internal detail](lgn_internal_detail.png)
+![LGN internal detail](assets/lgn2.png)
 
 ## Notes
 
